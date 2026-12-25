@@ -47,6 +47,8 @@ python -m pip install -r requirements.txt
 
 依赖：Pillow、numpy、opencv-python、imageio-ffmpeg、av（仅验证用）。
 
+> 下文命令用 `\` 作换行排版，复制时合成一行即可；Windows PowerShell 不支持 `\` 续行，请直接写成一行（或把 `\` 换成反引号 `` ` ``）。
+
 - **ffmpeg 不需要手工安装**：脚本依次查找 `--ffmpeg` 参数、环境变量 `FFMPEG`、仓库下 `bin/ffmpeg(.exe)`、`PATH` 里的 `ffmpeg`，最后回退到 `imageio-ffmpeg` 自带 ffmpeg（源机器用 v9.0.2，已验证 ProRes 4444 带 Alpha 编码）。
 - 源机器环境：Windows 11、Python 3.11、i5-13420H（8 核 12 线程）。Linux/macOS 只需把 `python` 换成 `python3`。
 - 磁盘空间：
@@ -151,7 +153,7 @@ python verify_full.py output/gold_countdown_FULL_1h_1600x360_30fps_prores4444.mo
 - [ ] `pip install -r requirements.txt` 成功
 - [ ] 冒烟测试 `smoke_12s.mov` 生成并验证通过（360 帧 / 12s / ProRes 4444 / Alpha 0–255）
 - [ ] 完整版 MOV 生成到 `output/gold_countdown_FULL_1h_1600x360_30fps_prores4444.mov`
-- [ ] `verify_mov.py` 临时脚本检查通过
+- [ ] `verify_mov.py` 检查通过
 - [ ] `verify_full.py` 输出 `RESULT: PASS`，报告已生成
 - [ ] 核对实际文件大小并汇报用户
 - [ ] 没有把任何媒体文件加入 Git（`git status --short` 干净）
