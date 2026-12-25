@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+output/
+*.mov
+*.mp4
+*.webm
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.log
+*_parts/
+*.parts/
+.DS_Store
+Thumbs.db
